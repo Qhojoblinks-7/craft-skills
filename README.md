@@ -17,7 +17,7 @@ Instead of letting AI assistants generate bloated files, mystery abstractions, T
 
 Every skill in this repository is anchored in five engineering principles:
 
-1. **Research Before Implementation ("Why Before How"):** Features, endpoints, and abstractions must earn their complexity by solving a concrete user or system problemâ€”with clear trade-offs stated upfront.
+1. **Research Before Implementation ("Why Before How"):** Features, endpoints, and abstractions must earn their complexity by solving a concrete user or system problem—with clear trade-offs stated upfront.
 2. **Low Cognitive Load:** Both the codebase and the user interface stay uncluttered. Functions do one clear job, screens reveal complexity progressively, and non-obvious logic documents *why* it exists.
 3. **Strict Architectural Boundaries:** Reads are separated from writes on the backend; server state is separated from client UI state on the frontend; styling tokens live in dedicated theme files rather than inline magic values.
 4. **Information Architecture (IA) & HCI:** Interfaces follow human mental models and task flows, giving immediate, tactile feedback (loading skeletons, pending states, clear recovery paths) and snappy, purposeful motion.
@@ -30,7 +30,7 @@ Every skill in this repository is anchored in five engineering principles:
 | Skill | Focus Area | Key Standards Enforced |
 | :--- | :--- | :--- |
 | **`backend-intent-craft`** | Backend Architecture & APIs | Research-backed feature rationale, low cognitive load, fail-fast validation, atomic transactions, and strict Django/DRF module separation (`models.py`, `selectors.py`, `services.py`, `serializers.py`, `views.py`, `urls.py`) or BaaS service isolation. |
-| **`frontend-alive-ia`** | Frontend IA, HCI & State | Information Architecture, progressive disclosure, immediate HCI feedback loops, purposeful motion (`120msâ€“200ms`), pure ES6+ `.js`/`.jsx` (zero TypeScript), and strict TanStack Query vs. Zustand state boundaries. |
+| **`frontend-alive-ia`** | Frontend IA, HCI & State | Information Architecture, progressive disclosure, immediate HCI feedback loops, purposeful motion (`120ms–200ms`), pure ES6+ `.js`/`.jsx` (zero TypeScript), and strict TanStack Query vs. Zustand state boundaries. |
 | **`ui-visual-craft`** | Visual System & Depth | Dedicated token files (`craft-theme.css` & `craftTokens.js`), Crisp Light & Crisp Dark parity, 4 elevation tiers (`base`, `raised`, `overlay`, `sunken`), 60-30-10 color hierarchy, and intentional multi-stop gradients. |
 
 ---
@@ -39,29 +39,29 @@ Every skill in this repository is anchored in five engineering principles:
 
 ```text
 craft-skills/
-â”œâ”€â”€ README.md
-â”œâ”€â”€ install.ps1                                      # Windows PowerShell installer (global or project)
-â”œâ”€â”€ install.sh                                       # macOS / Linux Bash installer (global or project)
-â”œâ”€â”€ init-project.ps1                                 # Bootstrap a new web or Expo app + copy theme tokens
-â”œâ”€â”€ .github/
-â”‚   â””â”€â”€ workflows/
-â”‚       â””â”€â”€ validate.yml                             # CI workflow validating all SKILL.md files on push
-â”œâ”€â”€ scripts/
-â”‚   â””â”€â”€ validate-skills.ps1                          # Frontmatter, folder-parity, and section validator
-â””â”€â”€ skills/
-    â”œâ”€â”€ backend-intent-craft/
-    â”‚   â”œâ”€â”€ SKILL.md
-    â”‚   â””â”€â”€ references/
-    â”‚       â””â”€â”€ research-and-architecture.md
-    â”œâ”€â”€ frontend-alive-ia/
-    â”‚   â”œâ”€â”€ SKILL.md
-    â”‚   â””â”€â”€ references/
-    â”‚       â””â”€â”€ ia-hci-playbook.md
-    â””â”€â”€ ui-visual-craft/
-        â”œâ”€â”€ SKILL.md
-        â””â”€â”€ assets/
-            â”œâ”€â”€ craft-theme.css                      # Web CSS depth tokens & tactile surface classes
-            â””â”€â”€ craftTokens.js                       # React Native / Expo light & dark JS tokens
+├── README.md
+├── install.ps1                                      # Windows PowerShell installer (global or project)
+├── install.sh                                       # macOS / Linux Bash installer (global or project)
+├── init-project.ps1                                 # Bootstrap a new web or Expo app + copy theme tokens
+├── .github/
+│   └── workflows/
+│       └── validate.yml                             # CI workflow validating all SKILL.md files on push
+├── scripts/
+│   └── validate-skills.ps1                          # Frontmatter, folder-parity, and section validator
+└── skills/
+    ├── backend-intent-craft/
+    │   ├── SKILL.md
+    │   └── references/
+    │       └── research-and-architecture.md
+    ├── frontend-alive-ia/
+    │   ├── SKILL.md
+    │   └── references/
+    │       └── ia-hci-playbook.md
+    └── ui-visual-craft/
+        ├── SKILL.md
+        └── assets/
+            ├── craft-theme.css                      # Web CSS depth tokens & tactile surface classes
+            └── craftTokens.js                       # React Native / Expo light & dark JS tokens
 
 ```
 
@@ -141,6 +141,6 @@ GitHub Actions automatically runs this check on every push and pull request via 
 
 ## License
 
-MIT â€” fork it, adapt the rules to your stack, and build software with clarity and intent.
+MIT—fork it, adapt the rules to your stack, and build software with clarity and intent.
 
 ```

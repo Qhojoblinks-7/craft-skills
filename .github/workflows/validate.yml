@@ -1,0 +1,20 @@
+name: Validate Craft Skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup PowerShell
+        uses: actions/setup-powershell@v1
+
+      - name: Run validation script
+        run: ./scripts/validate-skills.ps1
+        shell: pwsh
