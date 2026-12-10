@@ -1,4 +1,4 @@
-param(
+﻿param(
   [ValidateSet("web", "expo")]
   [string]$Platform = "web",
   [string]$ProjectPath = ".",
@@ -123,7 +123,7 @@ Remove-Item -Recurse -Force $TmpDir
 
 ### 4. Paste into `init-project.sh` (macOS / Linux Companion Script)
 
-Replace `YOUR_HANDLE` with your GitHub username.
+Replace `Qhojoblink-7` with your GitHub username.
 
 ```bash
 #!/usr/bin/env bash
@@ -132,7 +132,7 @@ set -euo pipefail
 PLATFORM="${1:-web}"
 PROJECT_PATH="${2:-.}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-REPO_URL="${CRAFT_SKILLS_REPO:-https://github.com/YOUR_HANDLE/craft-skills.git}"
+REPO_URL="${CRAFT_SKILLS_REPO:-https://github.com/Qhojoblink-7/craft-skills.git}"
 
 if [[ "$PLATFORM" != "web" && "$PLATFORM" != "expo" ]]; then
   echo "Usage: $0 [web|expo] [project_path]" >&2

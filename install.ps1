@@ -1,6 +1,6 @@
-param(
+﻿param(
   [string]$Scope = "global",
-  [string]$RepoUrl = "https://github.com/YOUR_HANDLE/craft-skills.git"
+  [string]$RepoUrl = "https://github.com/Qhojoblink-7/craft-skills.git"
 )
 
 $ErrorActionPreference = "Stop"

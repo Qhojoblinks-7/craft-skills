@@ -1,4 +1,4 @@
-param(
+﻿param(
   [ValidateSet("web", "expo")]
   [string]$Platform = "web",
   [string]$ProjectPath = ".",
@@ -15,7 +15,7 @@ $LocalSkillsPath = Join-Path $SkillsRepo "skills"
 $UseLocal = Test-Path $LocalSkillsPath
 
 if (-not $UseLocal) {
-  $RepoUrl = "https://github.com/YOUR_HANDLE/craft-skills.git"
+  $RepoUrl = "https://github.com/Qhojoblink-7/craft-skills.git"
   $TmpDir = Join-Path $env:TEMP ("craft-skills-init-" + [guid]::NewGuid().ToString("N"))
   git clone --depth 1 $RepoUrl $TmpDir | Out-Null
   $SourceRoot = $TmpDir

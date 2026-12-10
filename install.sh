@@ -1,7 +1,7 @@
-#!/usr/bin/env bash
+﻿#!/usr/bin/env bash
 set -euo pipefail
 
-REPO_URL="${CRAFT_SKILLS_REPO:-https://github.com/YOUR_HANDLE/craft-skills.git}"
+REPO_URL="${CRAFT_SKILLS_REPO:-https://github.com/Qhojoblink-7/craft-skills.git}"
 SCOPE="${1:-global}"
 TMP_DIR="$(mktemp -d)"
 
