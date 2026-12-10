@@ -1,8 +1,4 @@
-﻿Here is a complete, well-structured `README.md` that explains the philosophy behind `craft-skills`, how each skill works, what files are included, and how anyone can install or initialize a project with it.
-
-Replace `Qhojoblink-7` with your GitHub username before pasting it into `README.md`.
-
-```markdown
+﻿```markdown
 # Craft Skills
 
 [![Validate Craft Skills](https://github.com/Qhojoblink-7/craft-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/Qhojoblink-7/craft-skills/actions/workflows/validate.yml)
