@@ -1,0 +1,109 @@
+/* ==========================================================================
+   CRAFT UI VISUAL SYSTEM — Crisp Light & Dark Depth Tokens
+   ========================================================================== */
+
+:root {
+  /* 60% Dominant Canvas */
+  --surface-base: #fafafa;
+  /* 30% Secondary Elevated Surfaces */
+  --surface-raised: #ffffff;
+  --surface-overlay: #ffffff;
+  --surface-sunken: #f1f1f4;
+
+  /* Crisp Ink Hierarchy */
+  --ink-primary: #09090b;
+  --ink-secondary: #3f3f46;
+  --ink-muted: #71717a;
+
+  /* Razor-Sharp Borders & Light-Catch Highlights */
+  --border-crisp: rgba(9, 9, 11, 0.10);
+  --border-strong: rgba(9, 9, 11, 0.18);
+  --edge-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.90);
+  --edge-sunken: inset 0 1px 2px 0 rgba(9, 9, 11, 0.06);
+
+  /* Tight Physical Contact Shadows */
+  --depth-raised:
+    var(--edge-highlight),
+    0 1px 2px 0 rgba(9, 9, 11, 0.05),
+    0 4px 12px -2px rgba(9, 9, 11, 0.04);
+  --depth-overlay:
+    var(--edge-highlight),
+    0 4px 12px -2px rgba(9, 9, 11, 0.08),
+    0 16px 32px -6px rgba(9, 9, 11, 0.10);
+
+  /* 10% Focused Accent & Intentional Multi-Stop Gradient */
+  --accent-primary: #18181b;
+  --accent-ink: #ffffff;
+  --gradient-accent: linear-gradient(135deg, #09090b 0%, #27272a 50%, #3f3f46 100%);
+}
+
+.dark {
+  /* 60% Dominant Crisp-Black Canvas */
+  --surface-base: #050507;
+  /* 30% Secondary Machined Dark Surfaces */
+  --surface-raised: #0e0e12;
+  --surface-overlay: #15151b;
+  --surface-sunken: #09090b;
+
+  /* Crisp Ink Hierarchy */
+  --ink-primary: #fafafa;
+  --ink-secondary: #a1a1aa;
+  --ink-muted: #71717a;
+
+  /* Crisp Rim Borders & Top-Edge Light Catch */
+  --border-crisp: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --edge-highlight: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+  --edge-sunken: inset 0 2px 4px 0 rgba(0, 0, 0, 0.65);
+
+  /* Dark-Mode Physical Depth (Rim Light + Deep Contact Anchor) */
+  --depth-raised:
+    var(--edge-highlight),
+    0 1px 2px 0 rgba(0, 0, 0, 0.70),
+    0 8px 20px -4px rgba(0, 0, 0, 0.60);
+  --depth-overlay:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12),
+    0 8px 24px -4px rgba(0, 0, 0, 0.80),
+    0 20px 40px -8px rgba(0, 0, 0, 0.85);
+
+  /* 10% Focused Accent & Intentional Multi-Stop Gradient */
+  --accent-primary: #fafafa;
+  --accent-ink: #09090b;
+  --gradient-accent: linear-gradient(135deg, #ffffff 0%, #e4e4e7 50%, #a1a1aa 100%);
+}
+
+/* ==========================================================================
+   Tactile Surface Primitives
+   ========================================================================== */
+
+.craft-canvas {
+  background-color: var(--surface-base);
+  color: var(--ink-primary);
+}
+
+.craft-card {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--border-crisp);
+  box-shadow: var(--depth-raised);
+  transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease;
+}
+
+.craft-card-interactive:hover {
+  border-color: var(--border-strong);
+}
+
+.craft-card-interactive:active {
+  transform: scale(0.99);
+}
+
+.craft-well {
+  background-color: var(--surface-sunken);
+  border: 1px solid var(--border-crisp);
+  box-shadow: var(--edge-sunken);
+}
+
+.craft-overlay {
+  background-color: var(--surface-overlay);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--depth-overlay);
+}
